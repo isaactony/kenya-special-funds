@@ -1,0 +1,55 @@
+pattern,manager,fund,currency
+Mansa-X Special Fund KES,Standard Investment Bank,Mansa-X Special Fund KES,KES
+Mansa-X Special Fund USD,Standard Investment Bank,Mansa-X Special Fund USD,USD
+Mansa-X Shariah Special fund KES,Standard Investment Bank,Mansa-X Shariah Special Fund KES,KES
+Mansa-X Shariah Special fund USD,Standard Investment Bank,Mansa-X Shariah Special Fund USD,USD
+Oak Multi Asset Special KES,Faida,Oak Multi Asset Special KES Fund,KES
+Oak Multi Asset Special USD,Faida,Oak Multi Asset Special USD Fund,USD
+NCBA KES Basket Note,NCBA,NCBA KES Basket Note,KES
+NCBA Dollar Basket,NCBA,NCBA Dollar Basket Note,USD
+Madison.*Wealth,Madison,Madison Wealth Fund,KES
+Britam Special Fixed,Britam,Britam Special Fixed Income Fund,KES
+Old Mutual Special Fixed,Old Mutual,Old Mutual Special Fixed Income Fund,KES
+Etica Special Multi Asset,Etica,Etica Special Multi Asset Fund,KES
+Spearhead,Spearhead,Spearhead Africa Infrastructure Special Fund,KES
+NCBA Managed,NCBA,NCBA Managed Fund,KES
+Arvocap Multi-Asset,Arvocap,Arvocap Multi-Asset Strategy Special Fund,USD
+NCBA (Special )?Global Fixed Income,NCBA,NCBA Global Fixed Income Special Fund,USD
+NCBA Income Plus,NCBA,NCBA Income Plus Fund,KES
+NCBA Global Equity,NCBA,NCBA Global Equity Special Fund,USD
+Etica Special Wealth,Etica,Etica Special Wealth Fund,KES
+CIC (Special )?Wealth,CIC,CIC Special Wealth Fund,KES
+KCB Wealth,KCB,KCB Wealth Special Fund,KES
+^(Kuza Unit Trust Scheme \| )?Kuza Momentum,Kuza,Kuza Momentum Special Fund,KES
+Kuza Shariah Momentum,Kuza,Kuza Shariah Momentum Fund,KES
+Cytonn High Yield,Cytonn,Cytonn High Yield Special Fund,KES
+Cytonn Africa Financial,Cytonn,Cytonn Africa Financial Services Fund,KES
+Lofty.Corban Private Debt,Lofty Corban,Lofty Corban Private Debt Special Fund,KES
+Lofty.Corban Global Assets,Lofty Corban,Lofty Corban Global Assets Special Fund,USD
+Lofty.Corban Special Money Market,Lofty Corban,Lofty Corban Special Money Market Fund,KES
+Arvocap (\| )?Global Equity Special,Arvocap,Arvocap Global Equity Special Fund,USD
+Arvocap Africa Equity,Arvocap,Arvocap Africa Equity Special Fund,KES
+Eurofix,Arvocap,Arvocap Eurofix Fixed Income Special Fund,USD
+Mabruk,Arvocap,Arvocap Mabruk Sharia Special Fund,KES
+Arvocap (Global Sharia|Sharia Global|Sharia Special Global),Arvocap,Arvocap Global Sharia Special Fund,USD
+NCBA Diversified Investment,NCBA,NCBA Diversified Investment Fund,KES
+NCBA Dividend Plus,NCBA,NCBA Dividend Plus Fund,KES
+AA Kenya Managed,African Alliance,AA Kenya Managed Fund,KES
+AA Kenya Enhanced Yield,African Alliance,AA Kenya Enhanced Yield Fund,KES
+AA Kenya Special Fund,African Alliance,AA Kenya Special Fund,KES
+Dry Associates Special High Yield,Dry Associates,Dry Associates Special High Yield Fund,KES
+(Sterling Fixed Income|Special Sterling Fund),Sanlam,SanlamAllianz Special Sterling Fixed Income Fund,GBP
+Kibaba Multi-Asset Special Fund \(KES\),Kibaba,Kibaba Multi-Asset Special Fund KES,KES
+Kibaba Multi-Asset Special Fund \(USD\),Kibaba,Kibaba Multi-Asset Special Fund USD,USD
+CIC Global Balanced,CIC,CIC Global Balanced Special Fund,KES
+GCIB Multi Asset,GulfCap,GCIB Multi Asset Special Fund,KES
+GCIB Shariah Multi Asset,GulfCap,GCIB Shariah Multi Asset Special Fund,KES
+VCG Offshore Multi-Asset,VCG,VCG Offshore Multi-Asset Special Fund,USD
+VCG Offshore Fixed Income,VCG,VCG Offshore Fixed Income Special Fund,USD
+VCG Diversified Commodities,VCG,VCG Diversified Commodities Special Fund,USD
+VCG Offshore Money Market,VCG,VCG Offshore Money Market Special Fund,USD
+Capital A Multi Asset,Capital A,Capital A Multi Asset Strategy Special Fund,KES
+Etica (Special )?Shariah( special)? Fund$,Etica,Etica Special Shariah Fund KES,KES
+Etica (Special )?Shariah( special)? Fund USD,Etica,Etica Special Shariah Fund USD,USD
+Ziidi Shariah,Ziidi,Ziidi Shariah Money Market Fund,KES
+Enwealth,Enwealth,Enwealth Special Fixed Income Fund,KES

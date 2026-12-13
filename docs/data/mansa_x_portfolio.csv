@@ -1,0 +1,176 @@
+sheet_period,fund,item,holding_rank,name,weight_pct,source_file
+2024-03-31,KES,top_holding,1,Eurobonds,10.98,factsheet_2024_q1.pdf
+2024-03-31,KES,top_holding,2,Crude Oil,4.71,factsheet_2024_q1.pdf
+2024-03-31,KES,top_holding,3,Microsoft Inc,4.46,factsheet_2024_q1.pdf
+2024-03-31,KES,top_holding,4,S&P 500,4.20,factsheet_2024_q1.pdf
+2024-03-31,KES,top_holding,5,Gold Futures,4.01,factsheet_2024_q1.pdf
+2024-03-31,KES,top_holding,6,NVIDIA Corporation,3.69,factsheet_2024_q1.pdf
+2024-03-31,KES,top_holding,7,Novo Nordisk A/S,3.47,factsheet_2024_q1.pdf
+2024-03-31,KES,top_holding,8,US Dollar,3.31,factsheet_2024_q1.pdf
+2024-03-31,KES,top_holding,9,Cash & Cash Equivalents,3.08,factsheet_2024_q1.pdf
+2024-03-31,KES,top_holding,10,Eli Lilly & Company,2.99,factsheet_2024_q1.pdf
+2024-03-31,USD,top_holding,1,Eurobonds,12.86,factsheet_2024_q1.pdf
+2024-03-31,USD,top_holding,2,Cash & Cash Equivalents,5.29,factsheet_2024_q1.pdf
+2024-03-31,USD,top_holding,3,S&P 500,4.43,factsheet_2024_q1.pdf
+2024-03-31,USD,top_holding,4,Eli Lilly & Company,4.20,factsheet_2024_q1.pdf
+2024-03-31,USD,top_holding,5,Gold Futures,3.88,factsheet_2024_q1.pdf
+2024-03-31,USD,top_holding,6,Microsoft Inc,3.67,factsheet_2024_q1.pdf
+2024-03-31,USD,top_holding,7,Amazon.com Inc,3.53,factsheet_2024_q1.pdf
+2024-03-31,USD,top_holding,8,Advanced Micro Devices Inc,3.22,factsheet_2024_q1.pdf
+2024-03-31,USD,top_holding,9,JP Morgan Chase & Co,2.69,factsheet_2024_q1.pdf
+2024-03-31,USD,top_holding,10,Japanese Yen,2.47,factsheet_2024_q1.pdf
+2024-09-30,KES,top_holding,1,Fixed Income Instruments,15.68,factsheet_2024_q3.pdf
+2024-09-30,KES,top_holding,2,Interest Rate Derivatives,7.52,factsheet_2024_q3.pdf
+2024-09-30,KES,top_holding,3,S&P 500,6.12,factsheet_2024_q3.pdf
+2024-09-30,KES,top_holding,4,Gold Futures,5.89,factsheet_2024_q3.pdf
+2024-09-30,KES,top_holding,5,Meta Platforms Inc.,5.42,factsheet_2024_q3.pdf
+2024-09-30,KES,top_holding,6,Apple Inc,5.11,factsheet_2024_q3.pdf
+2024-09-30,KES,top_holding,7,The Southern Company,4.03,factsheet_2024_q3.pdf
+2024-09-30,KES,top_holding,8,Welltower Inc,3.52,factsheet_2024_q3.pdf
+2024-09-30,KES,top_holding,9,Bamburi Cement Ltd.,2.04,factsheet_2024_q3.pdf
+2024-09-30,KES,top_holding,10,Cash & Cash Equivalents,1.97,factsheet_2024_q3.pdf
+2024-09-30,USD,top_holding,1,Fixed Income Instruments,14.46,factsheet_2024_q3.pdf
+2024-09-30,USD,top_holding,2,Interest Rate Derivatives,8.01,factsheet_2024_q3.pdf
+2024-09-30,USD,top_holding,3,Nasdaq 100,5.32,factsheet_2024_q3.pdf
+2024-09-30,USD,top_holding,4,Gold Futures,5.17,factsheet_2024_q3.pdf
+2024-09-30,USD,top_holding,5,General Dynamics Corporation,4.99,factsheet_2024_q3.pdf
+2024-09-30,USD,top_holding,6,Broadcom Inc.,4.76,factsheet_2024_q3.pdf
+2024-09-30,USD,top_holding,7,Eli Lilly and Company,4.14,factsheet_2024_q3.pdf
+2024-09-30,USD,top_holding,8,Meta Platforms Inc.,3.69,factsheet_2024_q3.pdf
+2024-09-30,USD,top_holding,9,Walmart Inc.,3.10,factsheet_2024_q3.pdf
+2024-09-30,USD,top_holding,10,Cash & Cash Equivalents,2.10,factsheet_2024_q3.pdf
+2024-12-31,KES,top_holding,1,Fixed Income Instruments,12.65,factsheet_2024_q4.pdf
+2024-12-31,KES,top_holding,2,Interest Rate Derivatives,6.26,factsheet_2024_q4.pdf
+2024-12-31,KES,top_holding,3,S&P 500,4.82,factsheet_2024_q4.pdf
+2024-12-31,KES,top_holding,4,Natural Gas,3.03,factsheet_2024_q4.pdf
+2024-12-31,KES,top_holding,5,Canadian Dollar,2.87,factsheet_2024_q4.pdf
+2024-12-31,KES,top_holding,6,Microsoft Corporation,2.70,factsheet_2024_q4.pdf
+2024-12-31,KES,top_holding,7,Palantir Technologies Inc.,2.69,factsheet_2024_q4.pdf
+2024-12-31,KES,top_holding,8,Netflix Inc,2.64,factsheet_2024_q4.pdf
+2024-12-31,KES,top_holding,9,Eli Lilly & Company,2.58,factsheet_2024_q4.pdf
+2024-12-31,KES,top_holding,10,Cash & Cash Equivalents,2.51,factsheet_2024_q4.pdf
+2024-12-31,USD,top_holding,1,Fixed Income Instruments,12.57,factsheet_2024_q4.pdf
+2024-12-31,USD,top_holding,2,Interest Rate Derivatives,5.99,factsheet_2024_q4.pdf
+2024-12-31,USD,top_holding,3,Nasdaq 100,4.20,factsheet_2024_q4.pdf
+2024-12-31,USD,top_holding,4,Canadian Dollar,3.11,factsheet_2024_q4.pdf
+2024-12-31,USD,top_holding,5,Natural Gas,2.76,factsheet_2024_q4.pdf
+2024-12-31,USD,top_holding,6,Taiwan Semiconductor Company Ltd,2.45,factsheet_2024_q4.pdf
+2024-12-31,USD,top_holding,7,Broadcom Inc,2.44,factsheet_2024_q4.pdf
+2024-12-31,USD,top_holding,8,Gilead Sciences Inc,2.42,factsheet_2024_q4.pdf
+2024-12-31,USD,top_holding,9,Cash & Cash Equivalents,2.38,factsheet_2024_q4.pdf
+2024-12-31,USD,top_holding,10,Morgan Stanley,2.33,factsheet_2024_q4.pdf
+2025-06-30,KES,geography,,Africa,31.27,factsheet_2025_q2.pdf
+2025-06-30,KES,geography,,Americas,45.39,factsheet_2025_q2.pdf
+2025-06-30,KES,geography,,Oceania,2.01,factsheet_2025_q2.pdf
+2025-06-30,KES,geography,,Middle East & Asia,4.88,factsheet_2025_q2.pdf
+2025-06-30,KES,geography,,Europe,16.45,factsheet_2025_q2.pdf
+2025-06-30,KES,top_holding,1,Fixed Income Instruments,13.34,factsheet_2025_q2.pdf
+2025-06-30,KES,top_holding,2,Interest Rate Derivatives,5.12,factsheet_2025_q2.pdf
+2025-06-30,KES,top_holding,3,WTI Crude Oil,2.71,factsheet_2025_q2.pdf
+2025-06-30,KES,top_holding,4,Netflix Inc,1.89,factsheet_2025_q2.pdf
+2025-06-30,KES,top_holding,5,Oracle Corporation,1.66,factsheet_2025_q2.pdf
+2025-06-30,KES,top_holding,6,NVIDIA Corporation,1.58,factsheet_2025_q2.pdf
+2025-06-30,KES,top_holding,7,BAE Systems plc.,1.53,factsheet_2025_q2.pdf
+2025-06-30,KES,top_holding,8,Gold Futures,1.50,factsheet_2025_q2.pdf
+2025-06-30,KES,top_holding,9,Microsoft Corporation,1.47,factsheet_2025_q2.pdf
+2025-06-30,KES,top_holding,10,Cash & Cash Equivalents,1.35,factsheet_2025_q2.pdf
+2025-06-30,USD,geography,,Africa,20.00,factsheet_2025_q2.pdf
+2025-06-30,USD,geography,,Americas,48.23,factsheet_2025_q2.pdf
+2025-06-30,USD,geography,,Europe,24.69,factsheet_2025_q2.pdf
+2025-06-30,USD,geography,,Middle East & Asia,4.96,factsheet_2025_q2.pdf
+2025-06-30,USD,geography,,Oceania,2.12,factsheet_2025_q2.pdf
+2025-06-30,USD,top_holding,1,Fixed Income Instruments,13.26,factsheet_2025_q2.pdf
+2025-06-30,USD,top_holding,2,Interest Rate Derivatives,5.23,factsheet_2025_q2.pdf
+2025-06-30,USD,top_holding,3,WTI Crude Oil,2.87,factsheet_2025_q2.pdf
+2025-06-30,USD,top_holding,4,RTX Corporation,1.75,factsheet_2025_q2.pdf
+2025-06-30,USD,top_holding,5,Microsoft Corporation,1.74,factsheet_2025_q2.pdf
+2025-06-30,USD,top_holding,6,Meta Platforms Inc,1.70,factsheet_2025_q2.pdf
+2025-06-30,USD,top_holding,7,Silver Futures,1.62,factsheet_2025_q2.pdf
+2025-06-30,USD,top_holding,8,NVIDIA Corporation,1.49,factsheet_2025_q2.pdf
+2025-06-30,USD,top_holding,9,Vistra Corp,1.38,factsheet_2025_q2.pdf
+2025-06-30,USD,top_holding,10,Cash & Cash Equivalents,1.31,factsheet_2025_q2.pdf
+2025-12-31,KES,geography,,Europe,18.23,factsheet_2025_q4.pdf
+2025-12-31,KES,geography,,Oceania,1.34,factsheet_2025_q4.pdf
+2025-12-31,KES,geography,,Americas,53.42,factsheet_2025_q4.pdf
+2025-12-31,KES,geography,,Africa,23.09,factsheet_2025_q4.pdf
+2025-12-31,KES,geography,,Middle East & Asia,3.92,factsheet_2025_q4.pdf
+2025-12-31,KES,top_holding,1,Fixed Income Instruments,14.03,factsheet_2025_q4.pdf
+2025-12-31,KES,top_holding,2,Interest Rate Derivatives,5.07,factsheet_2025_q4.pdf
+2025-12-31,KES,top_holding,3,S&P 500,2.90,factsheet_2025_q4.pdf
+2025-12-31,KES,top_holding,4,Alphabet Inc,1.94,factsheet_2025_q4.pdf
+2025-12-31,KES,top_holding,5,Advanced Micro Devices Inc,1.89,factsheet_2025_q4.pdf
+2025-12-31,KES,top_holding,6,The Goldman Sachs Group Inc,1.71,factsheet_2025_q4.pdf
+2025-12-31,KES,top_holding,7,Eli Lilly & Company,1.52,factsheet_2025_q4.pdf
+2025-12-31,KES,top_holding,8,Silver Futures,1.48,factsheet_2025_q4.pdf
+2025-12-31,KES,top_holding,9,Cash & Cash Equivalents,1.25,factsheet_2025_q4.pdf
+2025-12-31,KES,top_holding,10,VanEck Gold Miners,1.16,factsheet_2025_q4.pdf
+2025-12-31,USD,geography,,Oceania,1.43,factsheet_2025_q4.pdf
+2025-12-31,USD,geography,,Europe,29.57,factsheet_2025_q4.pdf
+2025-12-31,USD,geography,,Middle East & Asia,3.68,factsheet_2025_q4.pdf
+2025-12-31,USD,geography,,Africa,10.31,factsheet_2025_q4.pdf
+2025-12-31,USD,geography,,Americas,55.01,factsheet_2025_q4.pdf
+2025-12-31,USD,top_holding,1,Fixed Income Instruments,14.11,factsheet_2025_q4.pdf
+2025-12-31,USD,top_holding,2,Interest Rate Derivatives,4.95,factsheet_2025_q4.pdf
+2025-12-31,USD,top_holding,3,Nasdaq 100,3.09,factsheet_2025_q4.pdf
+2025-12-31,USD,top_holding,4,Advanced Micro Devices Inc,1.92,factsheet_2025_q4.pdf
+2025-12-31,USD,top_holding,5,Eli Lilly & Company,1.87,factsheet_2025_q4.pdf
+2025-12-31,USD,top_holding,6,Alphabet Inc,1.63,factsheet_2025_q4.pdf
+2025-12-31,USD,top_holding,7,Gold Futures,1.50,factsheet_2025_q4.pdf
+2025-12-31,USD,top_holding,8,Walmart Inc,1.44,factsheet_2025_q4.pdf
+2025-12-31,USD,top_holding,9,Canadian Imperial Bank of Comm,1.36,factsheet_2025_q4.pdf
+2025-12-31,USD,top_holding,10,Cash & Cash Equivalents,1.28,factsheet_2025_q4.pdf
+2026-03-31,KES,geography,,Africa,24.69,factsheet_2026_q1.pdf
+2026-03-31,KES,geography,,Americas,52.85,factsheet_2026_q1.pdf
+2026-03-31,KES,geography,,Oceania,1.52,factsheet_2026_q1.pdf
+2026-03-31,KES,geography,,Europe,17.13,factsheet_2026_q1.pdf
+2026-03-31,KES,geography,,Middle East & Asia,3.81,factsheet_2026_q1.pdf
+2026-03-31,KES,top_holding,1,Fixed Income Instruments,13.73,factsheet_2026_q1.pdf
+2026-03-31,KES,top_holding,2,Interest Rate Derivatives,4.87,factsheet_2026_q1.pdf
+2026-03-31,KES,top_holding,3,WTI Crude Oil Futures,2.21,factsheet_2026_q1.pdf
+2026-03-31,KES,top_holding,4,Family Bank Limited,1.52,factsheet_2026_q1.pdf
+2026-03-31,KES,top_holding,5,Exxon Mobil Corporation,1.46,factsheet_2026_q1.pdf
+2026-03-31,KES,top_holding,6,Lockheed Martin Corporation,1.39,factsheet_2026_q1.pdf
+2026-03-31,KES,top_holding,7,BAE Systems plc,1.34,factsheet_2026_q1.pdf
+2026-03-31,KES,top_holding,8,Monday.com Ltd,1.28,factsheet_2026_q1.pdf
+2026-03-31,KES,top_holding,9,Cash & Cash Equivalents,1.25,factsheet_2026_q1.pdf
+2026-03-31,KES,top_holding,10,Nasdaq 100,1.2,factsheet_2026_q1.pdf
+2026-03-31,USD,geography,,Middle East & Asia,3.98,factsheet_2026_q1.pdf
+2026-03-31,USD,geography,,Africa,11.24,factsheet_2026_q1.pdf
+2026-03-31,USD,geography,,Americas,55.9,factsheet_2026_q1.pdf
+2026-03-31,USD,geography,,Europe,27.06,factsheet_2026_q1.pdf
+2026-03-31,USD,geography,,Oceania,1.82,factsheet_2026_q1.pdf
+2026-03-31,USD,top_holding,1,Fixed Income Instruments,14.53,factsheet_2026_q1.pdf
+2026-03-31,USD,top_holding,2,Interest Rate Derivatives,5.01,factsheet_2026_q1.pdf
+2026-03-31,USD,top_holding,3,WTI Crude Oil Futures,2.2,factsheet_2026_q1.pdf
+2026-03-31,USD,top_holding,4,Exxon Mobil Corporation,1.4,factsheet_2026_q1.pdf
+2026-03-31,USD,top_holding,5,Kinder Morgan Inc,1.37,factsheet_2026_q1.pdf
+2026-03-31,USD,top_holding,6,BAE Systems plc,1.35,factsheet_2026_q1.pdf
+2026-03-31,USD,top_holding,7,Cash & Cash Equivalents,1.33,factsheet_2026_q1.pdf
+2026-03-31,USD,top_holding,8,Lockheed Martin Corporation,1.29,factsheet_2026_q1.pdf
+2026-03-31,USD,top_holding,9,Nike Inc,1.24,factsheet_2026_q1.pdf
+2026-03-31,USD,top_holding,10,S&P 500,1.18,factsheet_2026_q1.pdf
+2026-09-30,KES,top_holding,1,Fixed Income Instruments,13.07,factsheet_2026_q3.pdf
+2026-09-30,KES,top_holding,2,Interest Rate Derivatives,4.30,factsheet_2026_q3.pdf
+2026-09-30,KES,top_holding,3,S&P 500,1.66,factsheet_2026_q3.pdf
+2026-09-30,KES,top_holding,4,Advanced Micro Devices Inc.,1.59,factsheet_2026_q3.pdf
+2026-09-30,KES,top_holding,5,Family Bank,1.23,factsheet_2026_q3.pdf
+2026-09-30,KES,top_holding,6,Taiwan Semiconductor Company,1.02,factsheet_2026_q3.pdf
+2026-09-30,KES,top_holding,7,Alphabet Inc,0.92,factsheet_2026_q3.pdf
+2026-09-30,KES,top_holding,8,Texas Roadhouse Inc,0.88,factsheet_2026_q3.pdf
+2026-09-30,KES,top_holding,9,A.P. Moller - Maersk A/S,0.85,factsheet_2026_q3.pdf
+2026-09-30,KES,top_holding,10,Cash & Cash Equivalents,0.74,factsheet_2026_q3.pdf
+2026-09-30,USD,geography,,Americas,56.07,factsheet_2026_q3.pdf
+2026-09-30,USD,geography,,Europe,26.85,factsheet_2026_q3.pdf
+2026-09-30,USD,geography,,Oceania,0.38,factsheet_2026_q3.pdf
+2026-09-30,USD,geography,,Middle East & Asia,4.01,factsheet_2026_q3.pdf
+2026-09-30,USD,geography,,Africa,12.69,factsheet_2026_q3.pdf
+2026-09-30,USD,top_holding,1,Fixed Income Instruments,12.45,factsheet_2026_q3.pdf
+2026-09-30,USD,top_holding,2,Interest Rate Derivatives,4.10,factsheet_2026_q3.pdf
+2026-09-30,USD,top_holding,3,Advanced Micro Devices Inc.,1.73,factsheet_2026_q3.pdf
+2026-09-30,USD,top_holding,4,Nasdaq 100,1.64,factsheet_2026_q3.pdf
+2026-09-30,USD,top_holding,5,Otis Worldwide Corporation,1.09,factsheet_2026_q3.pdf
+2026-09-30,USD,top_holding,6,Alphabet Inc.,0.98,factsheet_2026_q3.pdf
+2026-09-30,USD,top_holding,7,First Trust Cybersecurity ETF,0.86,factsheet_2026_q3.pdf
+2026-09-30,USD,top_holding,8,Cash & Cash Equivalents,0.82,factsheet_2026_q3.pdf
+2026-09-30,USD,top_holding,9,Space Exploration Technologies Corp,0.77,factsheet_2026_q3.pdf
+2026-09-30,USD,top_holding,10,A.P. Moller - Maersk A/S,0.71,factsheet_2026_q3.pdf

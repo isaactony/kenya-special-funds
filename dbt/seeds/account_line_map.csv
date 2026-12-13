@@ -1,0 +1,39 @@
+kind,label_pattern,measure,description
+income,^Total Income,total_income,Everything the fund earned in the year before charges
+income,^(Financial Servic|Operating Expenses),management_charge,The manager's financial services charge of 5% a year of assets
+income,^Purification,purification_expense,Income a Shariah fund gives away because it is not Shariah compliant
+income,^Total Expenses,total_expenses,All charges
+income,^(Net Surplus|Profit before distribution to unit|Profit Attributable to Unit),net_surplus,What was left for unit holders
+income,^(Interest Income|Profit attributable from placement),income_bank_interest,Interest or profit on bank deposits
+income,^(Fair Value|profit and loss$),income_fair_value,Gains and losses on assets valued at market prices
+income,Expected Credit,income_credit_loss_allowance,Change in the allowance for expected credit losses
+income,^Other Incomes,income_other,Foreign exchange and other income
+income_note,Offshore Trading,income_offshore_trading,Income from trading offshore
+income_note,(Sovereign Debt|Sukuk),income_sovereign_debt,Income from Eurobonds and sukuk
+income_note,Government Securities,income_government_securities,Income from Kenyan government securities
+income_note,Structured,income_structured_debt,Income from structured debt
+income_note,Credit Instrument,income_credit,Income from credit instruments
+income_note,Dividend,income_dividends,Dividends from Nairobi listed shares
+income_note,Unquoted,income_unquoted,Income from unquoted securities
+income_note,other funds,income_other_funds,Income from investments in other funds
+position,^TOTAL ASSETS,total_assets,Total assets at the year end
+position,^Unit Holders Balances,unit_holder_balances,What the fund owed its unit holders at the year end
+holders_note,^(At the start of the year|As at (1st )?January|At 1st January),opening_balance,Unit holder balances at the start of the year
+holders_note,^Addition,additions,Money invested during the year
+holders_note,^Redemption,redemptions,Money withdrawn during the year
+holders_note,^(Surplus available|Surplus distributed|Profits? distributed),surplus,The year's surplus added to unit holder balances
+holders_note,^Withholding,withholding_tax,Tax withheld on distributions
+holders_note,^(As at 31|At 31|AUM As at 31),closing_balance,Unit holder balances at the end of the year
+asset,^Offshore Assets,asset_offshore,Offshore assets at market value
+asset,^(NSE listed|Listed Securities),asset_nse_equities,Shares listed in Nairobi
+asset,^(Shares )?Unquoted,asset_unquoted,Unquoted securities
+asset,^(Government Securities|Treasury bonds),asset_government_securities,Kenyan government securities
+asset,^(Sovereign|Sukuk),asset_sovereign_bonds,Eurobonds and sukuk
+asset,^Credit Instruments,asset_credit,Credit instruments
+asset,^Structured debt,asset_structured_debt,Structured debt
+asset,^Fixed Deposit,asset_fixed_deposits,Fixed deposits with banks
+asset,^Call Deposit,asset_call_deposits,Call deposits with banks
+asset,^(Bank Balances|Cash and bank balances|Cash at Bank),asset_cash,Cash at banks
+asset,^(Accounts receivables?|Accrued Income),asset_receivables,Income earned but not yet received
+asset,^Expected credit loss on amorti,asset_credit_loss_allowance,Allowance for expected credit losses (negative)
+asset,^Investment in other Funds,asset_other_funds,Units in other collective investment schemes

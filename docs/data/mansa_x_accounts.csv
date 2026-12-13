@@ -1,0 +1,262 @@
+fund,currency,year,measure,description,value,column_printed,source_file,page
+kes,KES,2023,additions,Money invested during the year,9542890095,prior,accounts_2024.pdf,36
+kes,KES,2023,asset_call_deposits,Call deposits with banks,198666268,prior,accounts_2024.pdf,23
+kes,KES,2023,asset_cash,Cash at banks,1380287897,prior,accounts_2024.pdf,23
+kes,KES,2023,asset_credit,Credit instruments,1557882127,prior,accounts_2024.pdf,23
+kes,KES,2023,asset_fixed_deposits,Fixed deposits with banks,956358924,prior,accounts_2024.pdf,23
+kes,KES,2023,asset_government_securities,Kenyan government securities,568378149,prior,accounts_2024.pdf,23
+kes,KES,2023,asset_nse_equities,Shares listed in Nairobi,118950000,prior,accounts_2024.pdf,23
+kes,KES,2023,asset_offshore,Offshore assets at market value,10854253488,prior,accounts_2024.pdf,23
+kes,KES,2023,asset_receivables,Income earned but not yet received,3572528819,prior,accounts_2024.pdf,23
+kes,KES,2023,asset_unquoted,Unquoted securities,300000000,prior,accounts_2024.pdf,23
+kes,KES,2023,closing_balance,Unit holder balances at the end of the year,19507305672,prior,accounts_2024.pdf,24
+kes,KES,2023,income_bank_interest,Interest or profit on bank deposits,299230614,prior,accounts_2024.pdf,22
+kes,KES,2023,income_credit,Income from credit instruments,473072820,prior,accounts_2024.pdf,33
+kes,KES,2023,income_credit_loss_allowance,Change in the allowance for expected credit losses,0,prior,accounts_2024.pdf,22
+kes,KES,2023,income_dividends,Dividends from Nairobi listed shares,3819000,prior,accounts_2024.pdf,33
+kes,KES,2023,income_fair_value,Gains and losses on assets valued at market prices,-32088377,prior,accounts_2024.pdf,22
+kes,KES,2023,income_government_securities,Income from Kenyan government securities,0,prior,accounts_2024.pdf,33
+kes,KES,2023,income_offshore_trading,Income from trading offshore,2945612310,prior,accounts_2024.pdf,33
+kes,KES,2023,income_other,Foreign exchange and other income,16321326,prior,accounts_2024.pdf,22
+kes,KES,2023,income_unquoted,Income from unquoted securities,39000000,prior,accounts_2024.pdf,33
+kes,KES,2023,management_charge,The manager's financial services charge of 5% a year of assets,801710318,prior,accounts_2024.pdf,22
+kes,KES,2023,net_surplus,What was left for unit holders,2943257375,prior,accounts_2024.pdf,22
+kes,KES,2023,opening_balance,Unit holder balances at the start of the year,12358272843,prior,accounts_2024.pdf,36
+kes,KES,2023,redemptions,Money withdrawn during the year,-5325044473,prior,accounts_2024.pdf,36
+kes,KES,2023,surplus,The year's surplus added to unit holder balances,2943257375,prior,accounts_2024.pdf,36
+kes,KES,2023,total_assets,Total assets at the year end,19507305672,prior,accounts_2024.pdf,23
+kes,KES,2023,total_expenses,All charges,801710318,prior,accounts_2024.pdf,22
+kes,KES,2023,total_income,Everything the fund earned in the year before charges,3744967693,prior,accounts_2024.pdf,22
+kes,KES,2023,unit_holder_balances,What the fund owed its unit holders at the year end,19507305672,prior,accounts_2024.pdf,23
+kes,KES,2023,withholding_tax,Tax withheld on distributions,-12070168,prior,accounts_2024.pdf,36
+kes,KES,2024,additions,Money invested during the year,23602745648,current,accounts_2024.pdf,36
+kes,KES,2024,asset_call_deposits,Call deposits with banks,2800880922,current,accounts_2024.pdf,23
+kes,KES,2024,asset_cash,Cash at banks,2881247178,current,accounts_2024.pdf,23
+kes,KES,2024,asset_credit,Credit instruments,2023164308,current,accounts_2024.pdf,23
+kes,KES,2024,asset_credit_loss_allowance,Allowance for expected credit losses (negative),-296840476,prior,accounts_2025.pdf,37
+kes,KES,2024,asset_fixed_deposits,Fixed deposits with banks,1416875091,current,accounts_2024.pdf,23
+kes,KES,2024,asset_government_securities,Kenyan government securities,637795051,current,accounts_2024.pdf,23
+kes,KES,2024,asset_nse_equities,Shares listed in Nairobi,195905352,current,accounts_2024.pdf,23
+kes,KES,2024,asset_offshore,Offshore assets at market value,28816425613,current,accounts_2024.pdf,23
+kes,KES,2024,asset_receivables,Income earned but not yet received,0,current,accounts_2024.pdf,23
+kes,KES,2024,asset_sovereign_bonds,Eurobonds and sukuk,0,prior,accounts_2025.pdf,37
+kes,KES,2024,asset_structured_debt,Structured debt,0,prior,accounts_2025.pdf,37
+kes,KES,2024,asset_unquoted,Unquoted securities,320000000,current,accounts_2024.pdf,23
+kes,KES,2024,closing_balance,Unit holder balances at the end of the year,39051553432,current,accounts_2024.pdf,24
+kes,KES,2024,income_bank_interest,Interest or profit on bank deposits,232616660,current,accounts_2024.pdf,22
+kes,KES,2024,income_credit,Income from credit instruments,126434276,current,accounts_2024.pdf,33
+kes,KES,2024,income_credit_loss_allowance,Change in the allowance for expected credit losses,-296840476,current,accounts_2024.pdf,22
+kes,KES,2024,income_dividends,Dividends from Nairobi listed shares,90413096,current,accounts_2024.pdf,33
+kes,KES,2024,income_fair_value,Gains and losses on assets valued at market prices,1027036888,current,accounts_2024.pdf,22
+kes,KES,2024,income_government_securities,Income from Kenyan government securities,7595592,current,accounts_2024.pdf,33
+kes,KES,2024,income_offshore_trading,Income from trading offshore,4945153307,current,accounts_2024.pdf,33
+kes,KES,2024,income_other,Foreign exchange and other income,204770992,current,accounts_2024.pdf,22
+kes,KES,2024,income_sovereign_debt,Income from Eurobonds and sukuk,0,prior,accounts_2025.pdf,36
+kes,KES,2024,income_structured_debt,Income from structured debt,0,prior,accounts_2025.pdf,36
+kes,KES,2024,income_unquoted,Income from unquoted securities,39000000,current,accounts_2024.pdf,33
+kes,KES,2024,management_charge,The manager's financial services charge of 5% a year of assets,1217803769,current,accounts_2024.pdf,22
+kes,KES,2024,net_surplus,What was left for unit holders,5158376566,current,accounts_2024.pdf,22
+kes,KES,2024,opening_balance,Unit holder balances at the start of the year,19507305672,current,accounts_2024.pdf,36
+kes,KES,2024,redemptions,Money withdrawn during the year,-9181981955,current,accounts_2024.pdf,36
+kes,KES,2024,surplus,The year's surplus added to unit holder balances,5158376566,current,accounts_2024.pdf,36
+kes,KES,2024,total_assets,Total assets at the year end,39092293514,current,accounts_2024.pdf,23
+kes,KES,2024,total_expenses,All charges,1217803769,current,accounts_2024.pdf,22
+kes,KES,2024,total_income,Everything the fund earned in the year before charges,6376180335,current,accounts_2024.pdf,22
+kes,KES,2024,unit_holder_balances,What the fund owed its unit holders at the year end,39051553432,current,accounts_2024.pdf,23
+kes,KES,2024,withholding_tax,Tax withheld on distributions,-34892499,current,accounts_2024.pdf,36
+kes,KES,2025,additions,Money invested during the year,77907683359,current,accounts_2025.pdf,39
+kes,KES,2025,asset_call_deposits,Call deposits with banks,9452866280,current,accounts_2025.pdf,37
+kes,KES,2025,asset_cash,Cash at banks,4518494074,current,accounts_2025.pdf,37
+kes,KES,2025,asset_credit,Credit instruments,378154308,current,accounts_2025.pdf,37
+kes,KES,2025,asset_credit_loss_allowance,Allowance for expected credit losses (negative),-93745055,current,accounts_2025.pdf,37
+kes,KES,2025,asset_fixed_deposits,Fixed deposits with banks,0,current,accounts_2025.pdf,37
+kes,KES,2025,asset_government_securities,Kenyan government securities,12725098003,current,accounts_2025.pdf,37
+kes,KES,2025,asset_nse_equities,Shares listed in Nairobi,2551456110,current,accounts_2025.pdf,37
+kes,KES,2025,asset_offshore,Offshore assets at market value,57996723342,current,accounts_2025.pdf,37
+kes,KES,2025,asset_sovereign_bonds,Eurobonds and sukuk,14113301023,current,accounts_2025.pdf,37
+kes,KES,2025,asset_structured_debt,Structured debt,2889629327,current,accounts_2025.pdf,37
+kes,KES,2025,asset_unquoted,Unquoted securities,3176506695,current,accounts_2025.pdf,37
+kes,KES,2025,closing_balance,Unit holder balances at the end of the year,107353426464,current,accounts_2025.pdf,39
+kes,KES,2025,income_bank_interest,Interest or profit on bank deposits,257110208,current,accounts_2025.pdf,24
+kes,KES,2025,income_credit,Income from credit instruments,65484177,current,accounts_2025.pdf,36
+kes,KES,2025,income_credit_loss_allowance,Change in the allowance for expected credit losses,203095421,current,accounts_2025.pdf,24
+kes,KES,2025,income_dividends,Dividends from Nairobi listed shares,57668488,current,accounts_2025.pdf,36
+kes,KES,2025,income_fair_value,Gains and losses on assets valued at market prices,1246179110,current,accounts_2025.pdf,24
+kes,KES,2025,income_government_securities,Income from Kenyan government securities,937399772,current,accounts_2025.pdf,36
+kes,KES,2025,income_offshore_trading,Income from trading offshore,12849604214,current,accounts_2025.pdf,36
+kes,KES,2025,income_other,Foreign exchange and other income,-107010182,current,accounts_2025.pdf,24
+kes,KES,2025,income_sovereign_debt,Income from Eurobonds and sukuk,1095250167,current,accounts_2025.pdf,36
+kes,KES,2025,income_structured_debt,Income from structured debt,557921603,current,accounts_2025.pdf,36
+kes,KES,2025,income_unquoted,Income from unquoted securities,37130743,current,accounts_2025.pdf,36
+kes,KES,2025,management_charge,The manager's financial services charge of 5% a year of assets,3597846297,current,accounts_2025.pdf,24
+kes,KES,2025,net_surplus,What was left for unit holders,13601987424,current,accounts_2025.pdf,24
+kes,KES,2025,opening_balance,Unit holder balances at the start of the year,39051553432,current,accounts_2025.pdf,39
+kes,KES,2025,redemptions,Money withdrawn during the year,-23445357784,current,accounts_2025.pdf,39
+kes,KES,2025,surplus,The year's surplus added to unit holder balances,13601987424,current,accounts_2025.pdf,39
+kes,KES,2025,total_assets,Total assets at the year end,107708484107,current,accounts_2025.pdf,25
+kes,KES,2025,total_expenses,All charges,3597846297,current,accounts_2025.pdf,24
+kes,KES,2025,total_income,Everything the fund earned in the year before charges,17199833720,current,accounts_2025.pdf,24
+kes,KES,2025,unit_holder_balances,What the fund owed its unit holders at the year end,107115866430,current,accounts_2025.pdf,25
+kes,KES,2025,withholding_tax,Tax withheld on distributions,0,current,accounts_2025.pdf,39
+shariah_kes,KES,2024,additions,Money invested during the year,745058019,current,accounts_2024.pdf,64
+shariah_kes,KES,2024,asset_cash,Cash at banks,9732462,prior,accounts_2025.pdf,68
+shariah_kes,KES,2024,asset_credit,Credit instruments,591186092,prior,accounts_2025.pdf,68
+shariah_kes,KES,2024,asset_credit_loss_allowance,Allowance for expected credit losses (negative),0,prior,accounts_2025.pdf,68
+shariah_kes,KES,2024,asset_fixed_deposits,Fixed deposits with banks,0,prior,accounts_2025.pdf,68
+shariah_kes,KES,2024,asset_nse_equities,Shares listed in Nairobi,0,prior,accounts_2025.pdf,68
+shariah_kes,KES,2024,asset_offshore,Offshore assets at market value,128201469,prior,accounts_2025.pdf,68
+shariah_kes,KES,2024,asset_sovereign_bonds,Eurobonds and sukuk,0,prior,accounts_2025.pdf,68
+shariah_kes,KES,2024,asset_structured_debt,Structured debt,0,prior,accounts_2025.pdf,68
+shariah_kes,KES,2024,closing_balance,Unit holder balances at the end of the year,728933842,current,accounts_2024.pdf,54
+shariah_kes,KES,2024,income_bank_interest,Interest or profit on bank deposits,4505184,prior,accounts_2025.pdf,56
+shariah_kes,KES,2024,income_credit,Income from credit instruments,5995636,current,accounts_2024.pdf,63
+shariah_kes,KES,2024,income_credit_loss_allowance,Change in the allowance for expected credit losses,0,prior,accounts_2025.pdf,56
+shariah_kes,KES,2024,income_fair_value,Gains and losses on assets valued at market prices,39210184,prior,accounts_2025.pdf,56
+shariah_kes,KES,2024,income_offshore_trading,Income from trading offshore,11719032,current,accounts_2024.pdf,63
+shariah_kes,KES,2024,income_sovereign_debt,Income from Eurobonds and sukuk,3029247,current,accounts_2024.pdf,63
+shariah_kes,KES,2024,income_structured_debt,Income from structured debt,0,prior,accounts_2025.pdf,67
+shariah_kes,KES,2024,management_charge,The manager's financial services charge of 5% a year of assets,20985173,prior,accounts_2025.pdf,56
+shariah_kes,KES,2024,net_surplus,What was left for unit holders,43328337,prior,accounts_2025.pdf,56
+shariah_kes,KES,2024,opening_balance,Unit holder balances at the start of the year,0,current,accounts_2024.pdf,54
+shariah_kes,KES,2024,purification_expense,Income a Shariah fund gives away because it is not Shariah compliant,186181,prior,accounts_2025.pdf,56
+shariah_kes,KES,2024,redemptions,Money withdrawn during the year,-59412106,current,accounts_2024.pdf,64
+shariah_kes,KES,2024,surplus,The year's surplus added to unit holder balances,43287929,current,accounts_2024.pdf,64
+shariah_kes,KES,2024,total_assets,Total assets at the year end,729120023,prior,accounts_2025.pdf,57
+shariah_kes,KES,2024,total_expenses,All charges,21171354,prior,accounts_2025.pdf,56
+shariah_kes,KES,2024,total_income,Everything the fund earned in the year before charges,64499691,prior,accounts_2025.pdf,56
+shariah_kes,KES,2024,unit_holder_balances,What the fund owed its unit holders at the year end,728933841,prior,accounts_2025.pdf,57
+shariah_kes,KES,2024,withholding_tax,Tax withheld on distributions,0,current,accounts_2024.pdf,64
+shariah_kes,KES,2025,additions,Money invested during the year,1843197501,current,accounts_2025.pdf,69
+shariah_kes,KES,2025,asset_cash,Cash at banks,122365998,current,accounts_2025.pdf,68
+shariah_kes,KES,2025,asset_credit,Credit instruments,38500000,current,accounts_2025.pdf,68
+shariah_kes,KES,2025,asset_credit_loss_allowance,Allowance for expected credit losses (negative),-15673758,current,accounts_2025.pdf,68
+shariah_kes,KES,2025,asset_fixed_deposits,Fixed deposits with banks,595022108,current,accounts_2025.pdf,68
+shariah_kes,KES,2025,asset_nse_equities,Shares listed in Nairobi,51966935,current,accounts_2025.pdf,68
+shariah_kes,KES,2025,asset_offshore,Offshore assets at market value,305617915,current,accounts_2025.pdf,68
+shariah_kes,KES,2025,asset_sovereign_bonds,Eurobonds and sukuk,57653445,current,accounts_2025.pdf,68
+shariah_kes,KES,2025,asset_structured_debt,Structured debt,1367447592,current,accounts_2025.pdf,68
+shariah_kes,KES,2025,closing_balance,Unit holder balances at the end of the year,2509322579,current,accounts_2025.pdf,69
+shariah_kes,KES,2025,income_bank_interest,Interest or profit on bank deposits,9892329,current,accounts_2025.pdf,56
+shariah_kes,KES,2025,income_credit,Income from credit instruments,34561644,current,accounts_2025.pdf,67
+shariah_kes,KES,2025,income_credit_loss_allowance,Change in the allowance for expected credit losses,-15673758,current,accounts_2025.pdf,56
+shariah_kes,KES,2025,income_fair_value,Gains and losses on assets valued at market prices,38372603,current,accounts_2025.pdf,56
+shariah_kes,KES,2025,income_offshore_trading,Income from trading offshore,1216684,current,accounts_2025.pdf,67
+shariah_kes,KES,2025,income_sovereign_debt,Income from Eurobonds and sukuk,1655886,current,accounts_2025.pdf,67
+shariah_kes,KES,2025,income_structured_debt,Income from structured debt,184106631,current,accounts_2025.pdf,67
+shariah_kes,KES,2025,management_charge,The manager's financial services charge of 5% a year of assets,82075597,current,accounts_2025.pdf,56
+shariah_kes,KES,2025,net_surplus,What was left for unit holders,172446772,current,accounts_2025.pdf,56
+shariah_kes,KES,2025,opening_balance,Unit holder balances at the start of the year,728933842,current,accounts_2025.pdf,69
+shariah_kes,KES,2025,purification_expense,Income a Shariah fund gives away because it is not Shariah compliant,1122298,current,accounts_2025.pdf,56
+shariah_kes,KES,2025,redemptions,Money withdrawn during the year,-235255536,current,accounts_2025.pdf,69
+shariah_kes,KES,2025,surplus,The year's surplus added to unit holder balances,172446772,current,accounts_2025.pdf,69
+shariah_kes,KES,2025,total_assets,Total assets at the year end,2522900235,current,accounts_2025.pdf,57
+shariah_kes,KES,2025,total_expenses,All charges,83197895,current,accounts_2025.pdf,56
+shariah_kes,KES,2025,total_income,Everything the fund earned in the year before charges,255644667,current,accounts_2025.pdf,56
+shariah_kes,KES,2025,unit_holder_balances,What the fund owed its unit holders at the year end,2509322579,current,accounts_2025.pdf,57
+shariah_usd,USD,2024,additions,Money invested during the year,2803538,current,accounts_2024.pdf,79
+shariah_usd,USD,2024,asset_cash,Cash at banks,345454,current,accounts_2024.pdf,68
+shariah_usd,USD,2024,asset_credit,Credit instruments,1868057,current,accounts_2024.pdf,68
+shariah_usd,USD,2024,asset_offshore,Offshore assets at market value,262681,current,accounts_2024.pdf,68
+shariah_usd,USD,2024,closing_balance,Unit holder balances at the end of the year,2430077,current,accounts_2024.pdf,79
+shariah_usd,USD,2024,income_bank_interest,Interest or profit on bank deposits,1910,current,accounts_2024.pdf,67
+shariah_usd,USD,2024,income_credit_loss_allowance,Change in the allowance for expected credit losses,0,prior,accounts_2025.pdf,72
+shariah_usd,USD,2024,income_fair_value,Gains and losses on assets valued at market prices,68281,current,accounts_2024.pdf,67
+shariah_usd,USD,2024,management_charge,The manager's financial services charge of 5% a year of assets,-76237,current,accounts_2024.pdf,67
+shariah_usd,USD,2024,net_surplus,What was left for unit holders,45726,current,accounts_2024.pdf,67
+shariah_usd,USD,2024,opening_balance,Unit holder balances at the start of the year,0,prior,accounts_2025.pdf,85
+shariah_usd,USD,2024,purification_expense,Income a Shariah fund gives away because it is not Shariah compliant,-389,current,accounts_2024.pdf,67
+shariah_usd,USD,2024,redemptions,Money withdrawn during the year,-373461,current,accounts_2024.pdf,79
+shariah_usd,USD,2024,surplus,The year's surplus added to unit holder balances,45726,current,accounts_2024.pdf,79
+shariah_usd,USD,2024,total_assets,Total assets at the year end,2476192,current,accounts_2024.pdf,68
+shariah_usd,USD,2024,total_expenses,All charges,-76626,current,accounts_2024.pdf,67
+shariah_usd,USD,2024,total_income,Everything the fund earned in the year before charges,122352,current,accounts_2024.pdf,67
+shariah_usd,USD,2024,unit_holder_balances,What the fund owed its unit holders at the year end,2475803,current,accounts_2024.pdf,68
+shariah_usd,USD,2025,additions,Money invested during the year,5592345,current,accounts_2025.pdf,85
+shariah_usd,USD,2025,closing_balance,Unit holder balances at the end of the year,3993008,current,accounts_2025.pdf,85
+shariah_usd,USD,2025,income_bank_interest,Interest or profit on bank deposits,2197,current,accounts_2025.pdf,72
+shariah_usd,USD,2025,income_credit_loss_allowance,Change in the allowance for expected credit losses,-52120,current,accounts_2025.pdf,72
+shariah_usd,USD,2025,income_fair_value,Gains and losses on assets valued at market prices,74556,current,accounts_2025.pdf,72
+shariah_usd,USD,2025,management_charge,The manager's financial services charge of 5% a year of assets,210988,current,accounts_2025.pdf,72
+shariah_usd,USD,2025,net_surplus,What was left for unit holders,287624,current,accounts_2025.pdf,72
+shariah_usd,USD,2025,opening_balance,Unit holder balances at the start of the year,2475803,current,accounts_2025.pdf,85
+shariah_usd,USD,2025,purification_expense,Income a Shariah fund gives away because it is not Shariah compliant,3752,current,accounts_2025.pdf,72
+shariah_usd,USD,2025,redemptions,Money withdrawn during the year,-4362763,current,accounts_2025.pdf,85
+shariah_usd,USD,2025,surplus,The year's surplus added to unit holder balances,287624,current,accounts_2025.pdf,85
+shariah_usd,USD,2025,total_assets,Total assets at the year end,4016470,current,accounts_2025.pdf,73
+shariah_usd,USD,2025,total_income,Everything the fund earned in the year before charges,502364,current,accounts_2025.pdf,72
+shariah_usd,USD,2025,unit_holder_balances,What the fund owed its unit holders at the year end,3993008,current,accounts_2025.pdf,73
+usd,USD,2023,additions,Money invested during the year,19056273,prior,accounts_2024.pdf,50
+usd,USD,2023,asset_cash,Cash at banks,4433629,prior,accounts_2024.pdf,39
+usd,USD,2023,asset_credit,Credit instruments,4461116,prior,accounts_2024.pdf,39
+usd,USD,2023,asset_offshore,Offshore assets at market value,9233042,prior,accounts_2024.pdf,39
+usd,USD,2023,asset_other_funds,Units in other collective investment schemes,1000000,prior,accounts_2024.pdf,39
+usd,USD,2023,asset_receivables,Income earned but not yet received,1497342,prior,accounts_2024.pdf,39
+usd,USD,2023,closing_balance,Unit holder balances at the end of the year,20625219,prior,accounts_2024.pdf,50
+usd,USD,2023,income_bank_interest,Interest or profit on bank deposits,29176,prior,accounts_2024.pdf,38
+usd,USD,2023,income_credit,Income from credit instruments,796700,prior,accounts_2024.pdf,48
+usd,USD,2023,income_fair_value,Gains and losses on assets valued at market prices,0,prior,accounts_2024.pdf,38
+usd,USD,2023,income_offshore_trading,Income from trading offshore,874546,prior,accounts_2024.pdf,48
+usd,USD,2023,income_other_funds,Income from investments in other funds,0,prior,accounts_2024.pdf,48
+usd,USD,2023,income_sovereign_debt,Income from Eurobonds and sukuk,368471,prior,accounts_2024.pdf,48
+usd,USD,2023,management_charge,The manager's financial services charge of 5% a year of assets,562868,prior,accounts_2024.pdf,38
+usd,USD,2023,net_surplus,What was left for unit holders,1506025,prior,accounts_2024.pdf,38
+usd,USD,2023,opening_balance,Unit holder balances at the start of the year,3867568,prior,accounts_2024.pdf,50
+usd,USD,2023,redemptions,Money withdrawn during the year,-3804647,prior,accounts_2024.pdf,50
+usd,USD,2023,surplus,The year's surplus added to unit holder balances,1506025,prior,accounts_2024.pdf,50
+usd,USD,2023,total_assets,Total assets at the year end,20625219,prior,accounts_2024.pdf,39
+usd,USD,2023,total_income,Everything the fund earned in the year before charges,2068893,prior,accounts_2024.pdf,38
+usd,USD,2023,unit_holder_balances,What the fund owed its unit holders at the year end,20625219,prior,accounts_2024.pdf,39
+usd,USD,2023,withholding_tax,Tax withheld on distributions,0,prior,accounts_2024.pdf,40
+usd,USD,2024,additions,Money invested during the year,38444205,current,accounts_2024.pdf,50
+usd,USD,2024,asset_call_deposits,Call deposits with banks,0,prior,accounts_2025.pdf,53
+usd,USD,2024,asset_cash,Cash at banks,5542657,current,accounts_2024.pdf,39
+usd,USD,2024,asset_credit,Credit instruments,5274134,current,accounts_2024.pdf,39
+usd,USD,2024,asset_credit_loss_allowance,Allowance for expected credit losses (negative),0,prior,accounts_2025.pdf,53
+usd,USD,2024,asset_offshore,Offshore assets at market value,41204098,current,accounts_2024.pdf,39
+usd,USD,2024,asset_other_funds,Units in other collective investment schemes,1096197,current,accounts_2024.pdf,39
+usd,USD,2024,asset_receivables,Income earned but not yet received,0,current,accounts_2024.pdf,39
+usd,USD,2024,asset_sovereign_bonds,Eurobonds and sukuk,0,prior,accounts_2025.pdf,53
+usd,USD,2024,asset_unquoted,Unquoted securities,1096197,prior,accounts_2025.pdf,53
+usd,USD,2024,closing_balance,Unit holder balances at the end of the year,53077736,current,accounts_2024.pdf,50
+usd,USD,2024,income_bank_interest,Interest or profit on bank deposits,511331,current,accounts_2024.pdf,38
+usd,USD,2024,income_credit,Income from credit instruments,836910,current,accounts_2024.pdf,48
+usd,USD,2024,income_credit_loss_allowance,Change in the allowance for expected credit losses,0,prior,accounts_2025.pdf,41
+usd,USD,2024,income_fair_value,Gains and losses on assets valued at market prices,44939,current,accounts_2024.pdf,38
+usd,USD,2024,income_offshore_trading,Income from trading offshore,2209024,current,accounts_2024.pdf,48
+usd,USD,2024,income_other_funds,Income from investments in other funds,96197,current,accounts_2024.pdf,48
+usd,USD,2024,income_sovereign_debt,Income from Eurobonds and sukuk,1162083,current,accounts_2024.pdf,48
+usd,USD,2024,management_charge,The manager's financial services charge of 5% a year of assets,1732987,current,accounts_2024.pdf,38
+usd,USD,2024,net_surplus,What was left for unit holders,3127497,current,accounts_2024.pdf,38
+usd,USD,2024,opening_balance,Unit holder balances at the start of the year,20625219,current,accounts_2024.pdf,50
+usd,USD,2024,redemptions,Money withdrawn during the year,-9119184,current,accounts_2024.pdf,50
+usd,USD,2024,surplus,The year's surplus added to unit holder balances,3127497,current,accounts_2024.pdf,50
+usd,USD,2024,total_assets,Total assets at the year end,53117086,current,accounts_2024.pdf,39
+usd,USD,2024,total_expenses,All charges,1732987,prior,accounts_2025.pdf,41
+usd,USD,2024,total_income,Everything the fund earned in the year before charges,4860484,current,accounts_2024.pdf,38
+usd,USD,2024,unit_holder_balances,What the fund owed its unit holders at the year end,53077737,current,accounts_2024.pdf,39
+usd,USD,2024,withholding_tax,Tax withheld on distributions,0,current,accounts_2024.pdf,40
+usd,USD,2025,additions,Money invested during the year,72157206,current,accounts_2025.pdf,54
+usd,USD,2025,asset_call_deposits,Call deposits with banks,21898716,current,accounts_2025.pdf,53
+usd,USD,2025,asset_cash,Cash at banks,7241830,current,accounts_2025.pdf,53
+usd,USD,2025,asset_credit,Credit instruments,619128,current,accounts_2025.pdf,53
+usd,USD,2025,asset_credit_loss_allowance,Allowance for expected credit losses (negative),-241009,current,accounts_2025.pdf,53
+usd,USD,2025,asset_offshore,Offshore assets at market value,66727667,current,accounts_2025.pdf,53
+usd,USD,2025,asset_sovereign_bonds,Eurobonds and sukuk,21377247,current,accounts_2025.pdf,53
+usd,USD,2025,asset_unquoted,Unquoted securities,365970,current,accounts_2025.pdf,53
+usd,USD,2025,closing_balance,Unit holder balances at the end of the year,117252369,current,accounts_2025.pdf,43
+usd,USD,2025,income_bank_interest,Interest or profit on bank deposits,363568,current,accounts_2025.pdf,41
+usd,USD,2025,income_credit,Income from credit instruments,49218,current,accounts_2025.pdf,52
+usd,USD,2025,income_credit_loss_allowance,Change in the allowance for expected credit losses,-241009,current,accounts_2025.pdf,41
+usd,USD,2025,income_fair_value,Gains and losses on assets valued at market prices,-180212,current,accounts_2025.pdf,41
+usd,USD,2025,income_offshore_trading,Income from trading offshore,13843646,current,accounts_2025.pdf,52
+usd,USD,2025,income_other_funds,Income from investments in other funds,0,current,accounts_2025.pdf,52
+usd,USD,2025,income_sovereign_debt,Income from Eurobonds and sukuk,2902262,current,accounts_2025.pdf,52
+usd,USD,2025,management_charge,The manager's financial services charge of 5% a year of assets,4362232,current,accounts_2025.pdf,41
+usd,USD,2025,net_surplus,What was left for unit holders,12375241,current,accounts_2025.pdf,41
+usd,USD,2025,opening_balance,Unit holder balances at the start of the year,53077737,current,accounts_2025.pdf,54
+usd,USD,2025,redemptions,Money withdrawn during the year,-20357815,current,accounts_2025.pdf,54
+usd,USD,2025,surplus,The year's surplus added to unit holder balances,12375241,current,accounts_2025.pdf,54
+usd,USD,2025,total_assets,Total assets at the year end,117989550,current,accounts_2025.pdf,42
+usd,USD,2025,total_expenses,All charges,4362232,current,accounts_2025.pdf,41
+usd,USD,2025,total_income,Everything the fund earned in the year before charges,16737473,current,accounts_2025.pdf,41
+usd,USD,2025,unit_holder_balances,What the fund owed its unit holders at the year end,117252369,current,accounts_2025.pdf,42

@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: stg_sib__documents
+    tests:
+      - dbt_utils_free_row_count: {expected: 11}
+  - name: stg_cma__documents
+    tests:
+      - dbt_utils_free_row_count: {expected: 71}
+  - name: stg_cis__reports
+    tests:
+      - dbt_utils_free_row_count: {expected: 27}
+  - name: stg_cma__press_paragraphs
+    tests:
+      - row_count_at_least: {minimum: 1000}

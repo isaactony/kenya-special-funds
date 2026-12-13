@@ -1,0 +1,476 @@
+# The Metabase layer as code. Deployed by `python -I metabase/deploy.py --prune` after `metabase/connect.py`.
+#
+# Shorthand the deployer expands:
+#   "@column"          → a field ref on the question's model, typed from that model's columns
+#   "@column|quarter"  → the same with a temporal unit
+#   "metric:Name"      → one of the metrics below
+#   source: model:Name → built on that model in Metabase's visual editor
+# Questions with `sql:` are native SQL against the marts schema.
+
+collection: Kenya special funds
+
+models:
+  - name: Special funds
+    description: >-
+      Every special fund in the CMA's fund-by-fund tables (March 2025 to June 2026, March 2026 missing), with its
+      manager, currency and share of all special funds.
+    sql: |
+      select quarter_end, manager, fund, currency, is_mansa_x, aum_bn, share_of_special, rank_in_quarter, source_file
+      from marts.mart_special_funds
+    columns:
+      quarter_end:      {type: Date, name: Quarter ending}
+      manager:          {type: Text, name: Manager, semantic: Category}
+      fund:             {type: Text, name: Fund, semantic: Category}
+      currency:         {type: Text, name: Currency, semantic: Category}
+      is_mansa_x:       {type: Boolean, name: Mansa-X}
+      aum_bn:           {type: Decimal, name: Assets (KSh bn), settings: {decimals: 2}}
+      share_of_special: {type: Decimal, name: Share of special funds, settings: {number_style: percent, decimals: 1}}
+      rank_in_quarter:  {type: Integer, name: Rank}
+      source_file:      {type: Text, name: CIS report}
+
+  - name: Checks
+    description: Every consistency check run on the CMA's documents and Standard Investment Bank's fact sheets and accounts.
+    sql: select check_name, source_file, period, item, expected, actual, status, explanation from marts.mart_checks
+    columns:
+      check_name:  {type: Text, name: Check, semantic: Category}
+      source_file: {type: Text, name: Document}
+      period:      {type: Date, name: Period}
+      item:        {type: Text, name: Item}
+      expected:    {type: Decimal, name: Expected}
+      actual:      {type: Decimal, name: Actual}
+      status:      {type: Text, name: Status, semantic: Category}
+      explanation: {type: Text, name: Why}
+
+metrics:
+  - name: Special fund assets (KSh bn)
+    model: Special funds
+    description: Assets summed over special funds, in KSh billion.
+    aggregation: [sum, "@aum_bn"]
+
+dashboards:
+
+  # -------------------------------------------------------------------------------------------
+  - name: Special funds in the market
+    description: How much of Kenya's unit trust money sits in special funds, how much of that is Mansa-X, and how fast the CMA has been approving new ones.
+    cards:
+      - name: Special fund assets, June 2026
+        display: scalar
+        layout: [0, 0, 6, 3]
+        sql: select round(special_bn, 1) as "KSh bn" from marts.mart_industry_quarterly order by quarter_end desc limit 1
+      - name: Share of unit trust assets
+        display: scalar
+        layout: [6, 0, 6, 3]
+        sql: select special_share as "Share" from marts.mart_industry_quarterly order by quarter_end desc limit 1
+        viz: {column_settings: {'["name","Share"]': {number_style: percent, decimals: 1}}}
+      - name: Mansa-X share of special funds
+        display: scalar
+        layout: [12, 0, 6, 3]
+        sql: select mansa_x_share_of_special as "Share" from marts.mart_industry_quarterly order by quarter_end desc limit 1
+        viz: {column_settings: {'["name","Share"]': {number_style: percent, decimals: 1}}}
+      - name: Special funds reporting, June 2026
+        display: scalar
+        layout: [18, 0, 6, 3]
+        sql: select funds as "Funds" from marts.mart_special_concentration order by quarter_end desc limit 1
+      - name: Special funds' share of unit trust assets
+        display: area
+        layout: [0, 3, 14, 9]
+        sql: select quarter_end as "Quarter", special_share as "Special funds" from marts.mart_industry_quarterly order by 1
+        viz:
+          graph.dimensions: ["Quarter"]
+          graph.metrics: ["Special funds"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          column_settings: {'["name","Special funds"]': {number_style: percent}}
+          series_settings: {Special funds: {color: "#f47230"}}
+      - name: Mansa-X and every other special fund
+        display: bar
+        layout: [14, 3, 10, 9]
+        sql: |
+          select to_char(quarter_end, 'YYYY "Q"Q') as "Quarter", mansa_x_bn as "Mansa-X (SIB)", special_excl_mansa_x_bn as "Other special funds"
+          from marts.mart_industry_quarterly where mansa_x_bn is not null order by 1
+        viz:
+          graph.dimensions: ["Quarter"]
+          graph.metrics: ["Mansa-X (SIB)", "Other special funds"]
+          stackable.stack_type: stacked
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "KSh bn"
+          series_settings:
+            Mansa-X (SIB): {color: "#f47230"}
+            Other special funds: {color: "#c9c9c6"}
+      - name: Special fund classes announced by the CMA
+        display: line
+        layout: [0, 12, 12, 8]
+        sql: |
+          select published as "Release", max(cumulative_classes) as "Classes approved"
+          from marts.mart_special_fund_approvals group by 1 order by 1
+        viz:
+          graph.dimensions: ["Release"]
+          graph.metrics: ["Classes approved"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          line.interpolate: step-after
+          series_settings: {Classes approved: {color: "#2370cd"}}
+      - name: Approvals by manager
+        display: row
+        layout: [12, 12, 12, 8]
+        sql: |
+          select manager as "Manager", sum(classes) as "Classes" from marts.mart_special_fund_approvals
+          where classes is not null group by 1 order by 2 desc
+        viz: {graph.dimensions: ["Manager"], graph.metrics: ["Classes"], graph.x_axis.title_text: "", graph.y_axis.title_text: "",
+              graph.show_values: true, series_settings: {Classes: {color: "#2370cd"}}}
+      - name: Every approval
+        display: table
+        layout: [0, 20, 24, 8]
+        sql: |
+          select published as "Release", manager as "Manager", fund_as_printed as "Fund as the CMA printed it",
+                 classes as "Classes", approval as "Kind of approval"
+          from marts.mart_special_fund_approvals order by published desc, manager
+
+  # -------------------------------------------------------------------------------------------
+  - name: Who runs special funds
+    description: Every special fund the CMA reports, who manages it, and how concentrated the money is.
+    parameters:
+      - {name: Manager, slug: manager, type: string/=, field: manager, model: Special funds}
+    cards:
+      - name: Special funds, June 2026
+        display: table
+        layout: [0, 0, 10, 14]
+        sql: |
+          select rank_in_quarter as "#", fund as "Fund", round(aum_bn, 2) as "KSh bn", share_of_special as "Share"
+          from marts.mart_special_funds where quarter_end = '2026-06-30' order by 1
+        heatmap_columns: ["KSh bn"]
+        viz: {column_settings: {'["name","Share"]': {number_style: percent, decimals: 1}}}
+      - name: Special fund assets each quarter
+        source: model:Special funds
+        display: bar
+        layout: [10, 0, 14, 7]
+        query:
+          aggregation: ["metric:Special fund assets (KSh bn)"]
+          breakout: ["@quarter_end|quarter"]
+        viz: {graph.x_axis.title_text: "", graph.y_axis.title_text: "KSh bn", graph.show_values: true, graph.colors: ["#2370cd"]}
+      - name: Largest fund and the four Mansa-X funds
+        display: line
+        layout: [10, 7, 7, 7]
+        sql: |
+          select to_char(quarter_end, 'YYYY "Q"Q') as "Quarter", largest_fund_share as "Largest fund", mansa_x_share as "Four Mansa-X funds",
+                 top5_manager_share as "Largest five managers"
+          from marts.mart_special_concentration order by 1
+        viz:
+          graph.dimensions: ["Quarter"]
+          graph.metrics: ["Largest fund", "Four Mansa-X funds", "Largest five managers"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          column_settings: {'["name","Largest fund"]': {number_style: percent}, '["name","Four Mansa-X funds"]': {number_style: percent},
+                            '["name","Largest five managers"]': {number_style: percent}}
+          series_settings:
+            Largest fund: {color: "#f47230"}
+            Four Mansa-X funds: {color: "#f9a77c"}
+            Largest five managers: {color: "#2370cd"}
+      - name: Herfindahl index by manager
+        display: bar
+        layout: [17, 7, 7, 7]
+        sql: select to_char(quarter_end, 'YYYY "Q"Q') as "Quarter", round(hhi_by_manager) as "HHI" from marts.mart_special_concentration order by 1
+        viz: {graph.dimensions: ["Quarter"], graph.metrics: ["HHI"], graph.x_axis.title_text: "", graph.y_axis.title_text: "",
+              graph.show_values: true, series_settings: {HHI: {color: "#2370cd"}}}
+      - name: Funds by size
+        display: bar
+        layout: [0, 14, 12, 8]
+        sql: |
+          select to_char(quarter_end, 'YYYY "Q"Q') as "Quarter", funds - funds_under_1bn as "1bn or more", funds_under_1bn - funds_under_100m as "100m to 1bn",
+                 funds_under_100m as "Under 100m"
+          from marts.mart_special_concentration order by 1
+        viz:
+          graph.dimensions: ["Quarter"]
+          graph.metrics: ["1bn or more", "100m to 1bn", "Under 100m"]
+          stackable.stack_type: stacked
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "Funds"
+          series_settings:
+            1bn or more: {color: "#2370cd"}
+            100m to 1bn: {color: "#84b9f3"}
+            Under 100m: {color: "#c9c9c6"}
+      - name: Special funds by currency, June 2026
+        display: pie
+        layout: [12, 14, 6, 8]
+        sql: |
+          select currency as "Currency", sum(aum_bn) as "KSh bn" from marts.mart_special_funds
+          where quarter_end = '2026-06-30' group by 1 order by 2 desc
+        viz: {pie.dimension: "Currency", pie.metric: "KSh bn", pie.colors: {KES: "#2370cd", USD: "#f47230", GBP: "#c9c9c6"}}
+      - name: Median special fund
+        display: scalar
+        layout: [18, 14, 6, 4]
+        sql: select round(median_fund_bn::numeric * 1000) as "KSh m" from marts.mart_special_concentration order by quarter_end desc limit 1
+      - name: Managers with a special fund
+        display: scalar
+        layout: [18, 18, 6, 4]
+        sql: select managers as "Managers" from marts.mart_special_concentration order by quarter_end desc limit 1
+
+  # -------------------------------------------------------------------------------------------
+  - name: Mansa-X returns
+    description: What Mansa-X's fact sheets say it returned, against the Treasury bill, inflation and the shilling, and how the yearly figure is put together.
+    cards:
+      - name: KES fund, 2025, as printed
+        display: scalar
+        layout: [0, 0, 6, 3]
+        sql: select net_return_pct / 100 as "Net" from marts.mart_mansa_x_annual where fund = 'KES' and year = 2025
+        viz: {column_settings: {'["name","Net"]': {number_style: percent, decimals: 2}}}
+      - name: KES fund, 2025, quarters compounded
+        display: scalar
+        layout: [6, 0, 6, 3]
+        sql: select quarters_compounded_pct / 100 as "Compounded" from marts.mart_mansa_x_annual where fund = 'KES' and year = 2025
+        viz: {column_settings: {'["name","Compounded"]': {number_style: percent, decimals: 2}}}
+      - name: 91-day Treasury bill, 2025 average
+        display: scalar
+        layout: [12, 0, 6, 3]
+        sql: select tbill_91_avg / 100 as "Rate" from marts.mart_mansa_x_annual where fund = 'KES' and year = 2025
+        viz: {column_settings: {'["name","Rate"]': {number_style: percent, decimals: 2}}}
+      - name: Quarters with a loss since mid-2022
+        display: scalar
+        layout: [18, 0, 6, 3]
+        sql: select count(*) filter (where net_return_pct < 0) as "Quarters" from marts.mart_mansa_x_returns
+      - name: KES fund each quarter against the Treasury bill
+        display: combo
+        layout: [0, 3, 16, 9]
+        sql: |
+          select to_char(quarter_end, 'YYYY "Q"Q') as "Quarter", net_return_pct as "Mansa-X KES", round(tbill_91_quarter_pct, 2) as "Treasury bill",
+                 round(inflation_quarter_pct, 2) as "Inflation"
+          from marts.mart_mansa_x_returns where fund = 'KES' order by 1
+        viz:
+          graph.dimensions: ["Quarter"]
+          graph.metrics: ["Mansa-X KES", "Treasury bill", "Inflation"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "% in the quarter"
+          graph.y_axis.auto_split: false
+          series_settings:
+            Mansa-X KES: {display: bar, color: "#f47230"}
+            Treasury bill: {display: line, color: "#2370cd"}
+            Inflation: {display: line, color: "#666666"}
+      - name: Printed, compounded and gross
+        display: table
+        layout: [16, 3, 8, 9]
+        sql: |
+          select fund || ' ' || year as "Year", to_char(net_return_pct, 'FM90.00') as "Printed",
+                 to_char(quarters_compounded_pct, 'FM90.00') as "Compounded", to_char(gross_return_pct, 'FM90.00') as "Gross"
+          from marts.mart_mansa_x_annual where quarters = 4 order by fund, year
+      - name: Yearly return against the Treasury bill and inflation
+        display: bar
+        layout: [0, 12, 12, 8]
+        sql: |
+          select year::text as "Year", net_return_pct as "Mansa-X KES", round(tbill_91_avg, 2) as "Treasury bill",
+                 round(inflation_dec, 2) as "Inflation"
+          from marts.mart_mansa_x_annual where fund = 'KES' order by 1
+        viz:
+          graph.dimensions: ["Year"]
+          graph.metrics: ["Mansa-X KES", "Treasury bill", "Inflation"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "%"
+          series_settings:
+            Mansa-X KES: {color: "#f47230"}
+            Treasury bill: {color: "#2370cd"}
+            Inflation: {color: "#c9c9c6"}
+      - name: Dollar fund in dollars and in shillings
+        display: bar
+        layout: [12, 12, 12, 8]
+        sql: |
+          select year::text as "Year", net_return_pct as "In dollars", round(usd_fund_in_shillings_pct, 2) as "In shillings"
+          from marts.mart_mansa_x_annual where fund = 'USD' and not annualised order by 1
+        viz:
+          graph.dimensions: ["Year"]
+          graph.metrics: ["In dollars", "In shillings"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "%"
+          graph.y_axis.auto_split: false
+          graph.show_values: true
+          series_settings:
+            In dollars: {color: "#f47230"}
+            In shillings: {color: "#2370cd"}
+      - name: Dollar fund each quarter
+        display: line
+        layout: [0, 20, 24, 7]
+        sql: |
+          select quarter_end as "Quarter", net_return_pct as "Mansa-X USD", round(kes_per_usd_change_pct, 2) as "Shillings per dollar, change"
+          from marts.mart_mansa_x_returns where fund = 'USD' order by 1
+        viz:
+          graph.dimensions: ["Quarter"]
+          graph.metrics: ["Mansa-X USD", "Shillings per dollar, change"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "%"
+          graph.y_axis.auto_split: false
+          series_settings:
+            Mansa-X USD: {color: "#f47230"}
+            Shillings per dollar, change: {color: "#666666"}
+
+  # -------------------------------------------------------------------------------------------
+  - name: Inside Mansa-X's accounts
+    description: The audited accounts of the Mansa-X shilling fund for 2023 to 2025, and what its fact sheets say it holds.
+    cards:
+      - name: Income, 2025
+        display: scalar
+        layout: [0, 0, 6, 3]
+        sql: select round(total_income_bn, 2) as "KSh bn" from marts.mart_mansa_x_kes_year where year = 2025
+      - name: Financial services charge, 2025
+        display: scalar
+        layout: [6, 0, 6, 3]
+        sql: select round(management_charge_bn, 2) as "KSh bn" from marts.mart_mansa_x_kes_year where year = 2025
+      - name: Charge as a share of income
+        display: scalar
+        layout: [12, 0, 6, 3]
+        sql: select charge_share_of_income as "Share" from marts.mart_mansa_x_kes_year where year = 2025
+        viz: {column_settings: {'["name","Share"]': {number_style: percent, decimals: 1}}}
+      - name: Offshore share of assets, end 2025
+        display: scalar
+        layout: [18, 0, 6, 3]
+        sql: select offshore_share_of_assets as "Share" from marts.mart_mansa_x_kes_year where year = 2025
+        viz: {column_settings: {'["name","Share"]': {number_style: percent, decimals: 1}}}
+      - name: Income by source
+        display: bar
+        layout: [0, 3, 12, 9]
+        sql: |
+          select year::text as "Year", income_offshore_bn as "Offshore trading", income_fair_value_bn as "Fair value gains",
+                 income_government_debt_bn as "Government debt", income_credit_and_deposits_bn as "Credit and deposits",
+                 income_other_bn as "Other"
+          from marts.mart_mansa_x_kes_year order by 1
+        viz:
+          graph.dimensions: ["Year"]
+          graph.metrics: ["Offshore trading", "Fair value gains", "Government debt", "Credit and deposits", "Other"]
+          stackable.stack_type: stacked
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "KSh bn"
+          series_settings:
+            Offshore trading: {color: "#f47230"}
+            Fair value gains: {color: "#f9a77c"}
+            Government debt: {color: "#2370cd"}
+            Credit and deposits: {color: "#84b9f3"}
+            Other: {color: "#c9c9c6"}
+      - name: From income to surplus, 2025
+        display: waterfall
+        layout: [12, 3, 12, 9]
+        sql: |
+          select 'Offshore trading' as "Step", 1 as o, income_offshore_bn as "KSh bn" from marts.mart_mansa_x_kes_year where year = 2025
+          union all select 'Fair value gains', 2, income_fair_value_bn from marts.mart_mansa_x_kes_year where year = 2025
+          union all select 'Government debt', 3, income_government_debt_bn from marts.mart_mansa_x_kes_year where year = 2025
+          union all select 'Credit and deposits', 4, income_credit_and_deposits_bn from marts.mart_mansa_x_kes_year where year = 2025
+          union all select 'Other', 5, income_other_bn from marts.mart_mansa_x_kes_year where year = 2025
+          union all select '5% charge', 6, -management_charge_bn from marts.mart_mansa_x_kes_year where year = 2025
+          order by o
+        viz:
+          graph.dimensions: ["Step"]
+          graph.metrics: ["KSh bn"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          waterfall.show_total: true
+          waterfall.increase_color: "#f47230"
+          waterfall.decrease_color: "#2370cd"
+      - name: Money in and out
+        display: bar
+        layout: [0, 12, 12, 8]
+        sql: |
+          select year::text as "Year", additions_bn as "Money in", -redemptions_bn as "Money out", surplus_bn as "Surplus"
+          from marts.mart_mansa_x_kes_year order by 1
+        viz:
+          graph.dimensions: ["Year"]
+          graph.metrics: ["Money in", "Money out", "Surplus"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "KSh bn"
+          graph.show_values: true
+          series_settings:
+            Money in: {color: "#f47230"}
+            Money out: {color: "#2370cd"}
+            Surplus: {color: "#c9c9c6"}
+      - name: Assets at the year end
+        display: bar
+        layout: [12, 12, 12, 8]
+        sql: |
+          select year::text as "Year",
+                 case when asset_type = 'offshore' then 'Offshore'
+                      when asset_type in ('government_securities', 'sovereign_bonds') then 'Government and sovereign bonds'
+                      when asset_type in ('call_deposits', 'fixed_deposits', 'cash') then 'Deposits and cash'
+                      else 'Everything else' end as "Asset", sum(value) / 1e9 as "KSh bn"
+          from marts.mart_mansa_x_assets where fund = 'kes' group by 1, 2 order by 1
+        viz:
+          graph.dimensions: ["Year", "Asset"]
+          graph.metrics: ["KSh bn"]
+          stackable.stack_type: normalized
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          series_settings:
+            Offshore: {color: "#f47230"}
+            Government and sovereign bonds: {color: "#2370cd"}
+            Deposits and cash: {color: "#84b9f3"}
+            Everything else: {color: "#c9c9c6"}
+      - name: Where the shilling fund's exposure is
+        display: bar
+        layout: [0, 20, 10, 8]
+        sql: |
+          select to_char(sheet_period, 'Mon YYYY') as "Fact sheet", sheet_period, name as "Region", weight_pct as "%"
+          from marts.mart_mansa_x_portfolio where item = 'geography' and fund = 'KES' order by sheet_period
+        viz:
+          graph.dimensions: ["Fact sheet", "Region"]
+          graph.metrics: ["%"]
+          stackable.stack_type: stacked
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          series_settings:
+            Americas: {color: "#2370cd"}
+            Africa: {color: "#f47230"}
+            Europe: {color: "#84b9f3"}
+            Middle East & Asia: {color: "#b6d5f8"}
+            Oceania: {color: "#c9c9c6"}
+      - name: Top ten holdings on each fact sheet
+        display: table
+        layout: [10, 20, 14, 8]
+        sql: |
+          select sheet_period as "Fact sheet", fund as "Fund", holding_rank as "#", name as "Holding", weight_pct as "%"
+          from marts.mart_mansa_x_portfolio where item = 'top_holding' order by sheet_period desc, fund, holding_rank
+        heatmap_columns: ["%"]
+      - name: Every audited figure
+        display: table
+        layout: [0, 28, 24, 8]
+        sql: |
+          select fund as "Fund", year::text as "Year", measure as "Figure", description as "What it is", value as "Amount",
+                 column_printed as "Column", source_file as "Report", page as "Page"
+          from marts.mart_mansa_x_accounts order by fund, year, measure
+
+  # -------------------------------------------------------------------------------------------
+  - name: Checking the documents
+    description: Checks run on 27 CIS reports, 70 bulletins, 78 press releases and Standard Investment Bank's seven fact sheets and two sets of accounts.
+    parameters:
+      - {name: Check, slug: check, type: string/=, field: check_name, model: Checks}
+    cards:
+      - name: Checks by type
+        display: table
+        layout: [0, 0, 14, 9]
+        sql: |
+          select check_name as "Check", count(*) as "Run", count(*) filter (where status = 'pass') as "Passed",
+                 count(*) filter (where status = 'explained') as "Failed, explained"
+          from marts.mart_checks group by 1 order by 2 desc
+        heatmap_columns: ["Failed, explained"]
+      - name: Checks passed
+        display: scalar
+        layout: [14, 0, 5, 4]
+        sql: select count(*) filter (where status = 'pass')::numeric / count(*) as "Passed" from marts.mart_checks
+        viz: {column_settings: {'["name","Passed"]': {number_style: percent, decimals: 1}}}
+      - name: Failures without a cause
+        display: scalar
+        layout: [19, 0, 5, 4]
+        sql: select count(*) filter (where status = 'fail') as "Failures" from marts.mart_checks
+      - name: Figures read, by source
+        display: pie
+        layout: [14, 4, 10, 5]
+        sql: select source as "Source", sum(figures) as "Figures" from marts.mart_source_coverage group by 1 order by 2 desc
+        viz: {pie.dimension: "Source", pie.metric: "Figures"}
+      - name: Failed checks and why
+        source: model:Checks
+        display: table
+        layout: [0, 9, 24, 9]
+        query:
+          fields: ["@check_name", "@source_file", "@period", "@item", "@explanation"]
+          filter: ["!=", "@status", "pass"]
+          order-by: [["asc", "@period"]]
+      - name: How the fact sheets' growth figure tracks the quarters
+        display: table
+        layout: [0, 18, 24, 7]
+        sql: |
+          select source_file as "Fact sheet", item as "Fund", to_char(expected, 'FM0.00000') as "Quarters compounded",
+                 to_char(actual, 'FM0.00000') as "Growth figure, step", status as "Status"
+          from marts.mart_checks where check_name = 'growth_chart_compounds_quarters' order by item, period

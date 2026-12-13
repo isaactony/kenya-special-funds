@@ -1,0 +1,61 @@
+version: 2
+
+models:
+  - name: mart_checks
+    columns:
+      - name: status
+        tests:
+          - accepted_values: {values: ['pass', 'explained']}
+  - name: mart_special_funds
+    tests:
+      - unique_combination: {columns: [quarter_end, fund]}
+      - expression_is_true: {expression: "aum_bn > 0"}
+    columns:
+      - name: currency
+        tests:
+          - accepted_values: {values: ['KES', 'USD', 'GBP']}
+      - name: manager
+        tests: [not_null]
+  - name: mart_mansa_x_returns
+    tests:
+      - unique_combination: {columns: [fund, quarter_end]}
+    columns:
+      - name: net_return_pct
+        tests: [not_null]
+      - name: fund
+        tests:
+          - accepted_values: {values: ['KES', 'USD']}
+  - name: mart_mansa_x_annual
+    tests:
+      - unique_combination: {columns: [fund, year]}
+  - name: mart_mansa_x_accounts
+    tests:
+      - unique_combination: {columns: [fund, year, measure]}
+  - name: mart_industry_quarterly
+    columns:
+      - name: quarter_end
+        tests: [unique, not_null]
+      - name: special_share
+        tests:
+          - expression_is_true: {expression: "special_share between 0 and 1"}
+  - name: mart_special_fund_approvals
+    tests:
+      - dbt_utils_free_row_count: {expected: 54}
+    columns:
+      - name: release_file
+        tests: [not_null]
+      - name: manager
+        tests: [not_null]
+  - name: mart_mansa_x_kes_year
+    tests:
+      - expression_is_true:
+          expression: >-
+            abs(total_income_bn - (income_offshore_bn + income_fair_value_bn + income_government_debt_bn
+            + income_credit_and_deposits_bn + income_other_bn)) < 0.001
+    columns:
+      - name: year
+        tests: [unique, not_null]
+  - name: mart_special_concentration
+    columns:
+      - name: quarter_end
+        tests: [unique, not_null]

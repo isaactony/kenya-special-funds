@@ -1,0 +1,39 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: Source files as delivered, every value as text. Loaded by ingest/load_raw.py.
+    tables:
+      - name: cma_documents
+        description: Download manifest for the CMA's quarterly statistical bulletins, with sizes and SHA-256 hashes.
+      - name: cis_reports
+        description: >
+          Download manifest for the CMA's quarterly collective investment scheme reports, each fetched from the
+          Internet Archive because cmarcp.or.ke's certificate expired in October 2026.
+      - name: sib_documents
+        description: Download manifest for Standard Investment Bank's Mansa-X fact sheets, audited accounts and presentations.
+      - name: cma_press_releases
+        description: Every CMA press release on the listing at cma.or.ke/category/press-release, with its hash.
+      - name: bulletin_rates
+        description: Every row of the bulletins' monthly interest rate table, with the quarter heading it sat under.
+      - name: bulletin_scheme_aum
+        description: Every row of the bulletins' collective investment scheme table, one row per amount.
+      - name: cis_cells
+        description: Every shilling amount in the CIS reports, with captions, the fund-type section and the header above it.
+      - name: factsheet_items
+        description: >
+          Figures read off the Mansa-X fact sheets by word position: quarterly and annual returns, top holdings,
+          geographic split and the fund terms, with the page and position of each.
+      - name: accounts_lines
+        description: >
+          Every line with an amount in the Standard Investment Trust Fund's audited accounts, with the sub-fund,
+          statement or note it sits under and both columns as printed.
+      - name: press_paragraphs
+        description: The text of each CMA press release, one row per paragraph.
+      - name: imf_interest_rates
+        description: Kenya's monthly interest rates from the IMF's MFS_IR dataset.
+      - name: imf_cpi
+        description: Kenya's consumer price index, all items, monthly, from the IMF CPI dataset.
+      - name: imf_usd_rate
+        description: Shillings per US dollar from the IMF's exchange rate dataset, monthly average (PA_RT) and end of month (EOP_RT).

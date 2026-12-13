@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: int_cis__special_funds
+    description: Every row of the CIS reports' special funds tables, matched to a manager and fund.
+    tests:
+      - expression_is_true:
+          expression: "case when is_total_row then patterns_matched = 0 else patterns_matched = 1 end"
+  - name: int_sib__account_values
+    tests:
+      - unique_combination: {columns: [file, fund, year, measure]}
